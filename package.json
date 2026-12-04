@@ -1,0 +1,17 @@
+{
+  "name": "founder-claude-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Five production-tested Claude Code Agent Skills for shipping desktop apps, QA, promo videos and lean web deploys.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "validate": "node scripts/validate-skills.mjs",
+    "scan": "node scripts/scan-public-safety.mjs",
+    "check": "npm run validate && npm run scan && npm test"
+  }
+}
